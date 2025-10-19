@@ -1,8 +1,8 @@
 <?php
-$host = "localhost";      // Change if needed
-$db   = "rfid_equipment";
-$user = "root";           // Your DB username
-$pass = "";               // Your DB password
+$host = "sql211.infinityfree.com";      // Change if needed
+$db   = "if0_40200786_rfid_euipment";
+$user = "if0_40200786";           // Your DB username
+$pass = "ZvDgE9QphK";               // Your DB password
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$db;charset=utf8", $user, $pass);
